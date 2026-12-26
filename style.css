@@ -1,0 +1,15 @@
+body {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #1e1e1e;
+}
+h1 { font-size: 24px; }
+h2 { font-size: 18px; margin-top: 32px; }
+li { margin: 4px 0; }
+a { color: #5b4cdb; }
+hr { border: 0; border-top: 1px solid #e5e5e5; margin: 32px 0 16px; }
+code { background: #f4f4f6; padding: 1px 4px; border-radius: 3px; font-size: 14px; }
+.muted { color: #777; font-size: 14px; }
+.crumb { font-size: 14px; }
